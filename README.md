@@ -1,6 +1,6 @@
 ⚙️ ETL Pipelines
 
-<p>
+<p align="center">
 <img src="https://img.shields.io/badge/ETL-Extract%20%7C%20Transform%20%7C%20Load-2563EB?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Domain-Data%20Engineering-7C3AED?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Focus-Data%20Integration-0891B2?style=for-the-badge" />
@@ -11,9 +11,6 @@
 <img src="https://img.shields.io/badge/Automation-Pipelines-orange?style=flat-square" />
 <img src="https://img.shields.io/badge/Architecture-Modular-blueviolet?style=flat-square" />
 <img src="https://img.shields.io/badge/Structure-Organized-success?style=flat-square" />
-</p>
-
-<p>
 <img src="https://img.shields.io/badge/Documentation-Available-blue?style=flat-square" />
 <img src="https://img.shields.io/badge/Projects-Multi--Pipeline-informational?style=flat-square" />
 <img src="https://img.shields.io/badge/Maintenance-Continuous-success?style=flat-square" />
