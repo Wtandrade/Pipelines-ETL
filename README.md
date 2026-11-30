@@ -1,41 +1,65 @@
 ⚙️ ETL Pipelines
 
-<p align="center">
+<p>
 <img src="https://img.shields.io/badge/ETL-Extract%20%7C%20Transform%20%7C%20Load-2563EB?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Domain-Data%20Engineering-7C3AED?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Focus-Data%20Integration-0891B2?style=for-the-badge" />
 </p>
 
-<p align="center">
+<p>
 <img src="https://img.shields.io/badge/Data%20Processing-Enabled-0D9488?style=flat-square" />
 <img src="https://img.shields.io/badge/Automation-Pipelines-orange?style=flat-square" />
 <img src="https://img.shields.io/badge/Architecture-Modular-blueviolet?style=flat-square" />
 <img src="https://img.shields.io/badge/Structure-Organized-success?style=flat-square" />
 </p>
 
-<p align="center">
+<p>
 <img src="https://img.shields.io/badge/Documentation-Available-blue?style=flat-square" />
 <img src="https://img.shields.io/badge/Projects-Multi--Pipeline-informational?style=flat-square" />
 <img src="https://img.shields.io/badge/Maintenance-Continuous-success?style=flat-square" />
 <img src="https://img.shields.io/badge/Repository-Active-brightgreen?style=flat-square" />
 </p>
 
+---
+
 📌 Sobre o repositório
 Este repositório reúne diferentes pipelines de ETL (Extract, Transform, Load), organizados de forma independente para centralizar, documentar e facilitar a manutenção de processos de integração e processamento de dados.
 
-Cada projeto possui sua própria estrutura em uma subpasta específica, contendo um README com informações, documentação e orientações relacionadas ao respectivo pipeline.
+A proposta é manter um ambiente organizado para armazenar diferentes processos de engenharia de dados, permitindo que cada projeto tenha sua própria estrutura, implementação e documentação, sem perder a padronização e a organização do repositório principal.
 
-🎯 Objetivo
-Centralizar diferentes processos de ETL em um único repositório.
-Organizar pipelines de forma modular e independente.
-Facilitar a documentação, manutenção e evolução dos projetos.
-Promover a reutilização e padronização de processos de dados.
-Manter a documentação específica de cada pipeline junto à sua implementação.
+Os pipelines podem atender a diferentes necessidades e cenários, envolvendo fontes de dados distintas, regras de transformação, integrações e processos de carga.
 
-Estrutura meramente ilustrativa. A organização interna pode variar de acordo com as necessidades de cada projeto.
+Cada projeto possui seu próprio diretório e documentação específica, permitindo compreender individualmente seu funcionamento, seus objetivos e suas particularidades.
+---
+
+---
+
+🎯 Objetivos
+Centralização: reunir diferentes pipelines de dados em um único repositório.
+Organização: manter cada projeto em uma estrutura independente e bem definida.
+Modularidade: permitir que os pipelines evoluam individualmente, sem interferir diretamente em outros projetos.
+Documentação: manter informações específicas de cada implementação junto ao respectivo projeto.
+Manutenibilidade: facilitar ajustes, melhorias e acompanhamento dos processos existentes.
+Escalabilidade: permitir a inclusão de novos projetos e processos de ETL conforme novas necessidades surgirem.
+Padronização: incentivar boas práticas de organização, desenvolvimento e documentação.
+
+---
+
+🔄 Conceito de ETL
+ETL é um processo utilizado na engenharia de dados para coletar informações de diferentes fontes, realizar transformações e disponibilizá-las em um destino adequado para consumo.
+
+De maneira geral, o processo é dividido em três etapas:
+
+1. Extract — Extração
+Consiste na obtenção de dados provenientes de diferentes fontes, que podem incluir bancos de dados, arquivos, APIs, sistemas externos e outras origens de informação.
+
+2. Transform — Transformação
+Etapa responsável pelo tratamento e preparação dos dados, podendo envolver limpeza, padronização, validação, enriquecimento, aplicação de regras de negócio e adequação das informações.
+
+3. Load — Carga
+Consiste na disponibilização dos dados processados em seus respectivos destinos, permitindo sua utilização por aplicações, sistemas, ferramentas analíticas e demais consumidores.
 
 📁 Organização dos projetos
-
 ```
 text
 📦 etl-pipelines/
@@ -43,7 +67,7 @@ text
  ┃ ┗ 📄 README.md
  ┗ 📄 README.md
 ```
-Os diretórios acima são apenas ilustrativos.
+Estrutura meramente ilustrativa. A organização interna pode variar de acordo com as necessidades de cada projeto.
 
 Cada subpasta representa um projeto independente e pode conter:
 
@@ -54,6 +78,9 @@ Recursos necessários para execução dos processos.
 Documentação específica no arquivo README.md.
 
 Essa abordagem permite que cada pipeline possua seu próprio contexto, facilitando a navegação, o entendimento e a manutenção de suas respectivas implementações.
+---
+
+---
 
 📖 Documentação
 A documentação detalhada de cada pipeline está disponível diretamente em sua respectiva subpasta.
@@ -72,6 +99,9 @@ Este repositório está estruturado para receber novos pipelines e acompanhar a 
 Novas implementações podem ser adicionadas de maneira independente, respeitando a organização geral do repositório e mantendo a documentação correspondente atualizada.
 
 Melhorias, correções e adaptações podem ser realizadas continuamente, buscando garantir a confiabilidade, a clareza e a manutenibilidade dos processos de dados.
+---
+
+---
 
 🤝 Contribuição e boas práticas
 Para manter a consistência e a organização do repositório, recomenda-se:
